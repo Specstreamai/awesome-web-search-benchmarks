@@ -1,0 +1,477 @@
+{
+  "title": "SpecStream on 15 public web search and extraction benchmarks",
+  "published": "2026-11-29",
+  "frozen_build": "75054770ec",
+  "note": "Each row carries its own run date. Other systems' scores are the figures each benchmark or provider published.",
+  "source": "https://specstream.ai/benchmarks",
+  "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results",
+  "benchmarks": [
+    {
+      "benchmark": "SimpleQA Verified",
+      "category": "search",
+      "metric": "accuracy (%)",
+      "specstream_score": "99",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "100-question sample, frontier agent; 97.9 F-score on all 1,000 questions",
+      "run_date": "November 29, 2026",
+      "build": "",
+      "next_best_system": "Parallel",
+      "next_best_score": "97",
+      "others": [
+        {
+          "system": "Parallel",
+          "score": "97"
+        },
+        {
+          "system": "Exa",
+          "score": "91"
+        },
+        {
+          "system": "Perplexity",
+          "score": "95"
+        },
+        {
+          "system": "Tavily",
+          "score": "92"
+        }
+      ],
+      "benchmark_source": "https://huggingface.co/datasets/google/simpleqa-verified",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "SurfBench v2",
+      "category": "search",
+      "metric": "overall score",
+      "specstream_score": "84.6",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "80 tasks x 3 rounds",
+      "run_date": "November 29, 2026",
+      "build": "75054770ec",
+      "next_best_system": "perplexity-fast",
+      "next_best_score": "80.4",
+      "others": [
+        {
+          "system": "perplexity-fast",
+          "score": "80.4"
+        },
+        {
+          "system": "exa-lite",
+          "score": "79.3"
+        },
+        {
+          "system": "exa",
+          "score": "77.9"
+        },
+        {
+          "system": "parallel",
+          "score": "76.6"
+        }
+      ],
+      "benchmark_source": "https://specstream.ai/benchmarks",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "WideSearch",
+      "category": "research",
+      "metric": "item F1 Avg@4 (%)",
+      "specstream_score": "57.32",
+      "rank": 1,
+      "rank_note": "first among search APIs; 64.0 single trial",
+      "scope": "all 200 tasks x 4 trials, 800 runs",
+      "run_date": "November 23, 2026",
+      "build": "",
+      "next_best_system": "Exa Search API",
+      "next_best_score": "56.1",
+      "others": [
+        {
+          "system": "Exa Search API",
+          "score": "56.1"
+        },
+        {
+          "system": "Tavily Search API",
+          "score": "55.9"
+        },
+        {
+          "system": "Brave Search API",
+          "score": "54.8"
+        },
+        {
+          "system": "Perplexity Search API",
+          "score": "54.0"
+        },
+        {
+          "system": "Parallel Search API",
+          "score": "53.7"
+        },
+        {
+          "system": "OpenAI o3, multi-agent",
+          "score": "57.3"
+        }
+      ],
+      "benchmark_source": "https://github.com/ByteDance-Seed/WideSearch",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "AA-Omniscience",
+      "category": "search",
+      "metric": "accuracy (%)",
+      "specstream_score": "82.67",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "all 600 questions",
+      "run_date": "November 29, 2026",
+      "build": "75054770ec",
+      "next_best_system": "Keenable",
+      "next_best_score": "73",
+      "others": [
+        {
+          "system": "Keenable",
+          "score": "73"
+        },
+        {
+          "system": "Exa",
+          "score": "73"
+        },
+        {
+          "system": "Perplexity",
+          "score": "72"
+        }
+      ],
+      "benchmark_source": "https://artificialanalysis.ai/evaluations/omniscience",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "FRAMES",
+      "category": "research",
+      "metric": "accuracy (%)",
+      "specstream_score": "90.78",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "all 824 questions",
+      "run_date": "November 23, 2026",
+      "build": "",
+      "next_best_system": "Tongyi DeepResearch",
+      "next_best_score": "90.6",
+      "others": [
+        {
+          "system": "Tongyi DeepResearch",
+          "score": "90.6"
+        },
+        {
+          "system": "Gemini 1.5 Pro (oracle Wikipedia)",
+          "score": "72.9"
+        },
+        {
+          "system": "Gemini 1.5 Pro (multi-step BM25)",
+          "score": "66.0"
+        }
+      ],
+      "benchmark_source": "https://arxiv.org/abs/2409.12941",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "FreshQA",
+      "category": "search",
+      "metric": "accuracy (%)",
+      "specstream_score": "84.9",
+      "rank": 1,
+      "rank_note": "tied first with Brave",
+      "scope": "all 358 questions, one search call each",
+      "run_date": "November 22, 2026",
+      "build": "",
+      "next_best_system": "Brave Search API",
+      "next_best_score": "84.9",
+      "others": [
+        {
+          "system": "Brave Search API",
+          "score": "84.9"
+        },
+        {
+          "system": "Exa",
+          "score": "83.0"
+        },
+        {
+          "system": "Parallel",
+          "score": "82.7"
+        },
+        {
+          "system": "Tavily",
+          "score": "81.8"
+        }
+      ],
+      "benchmark_source": "https://cloro.dev/benchmarks",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "Seal-0",
+      "category": "research",
+      "metric": "accuracy (%)",
+      "specstream_score": "66.7",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "all 111 questions",
+      "run_date": "November 15, 2026",
+      "build": "",
+      "next_best_system": "Linkup Research",
+      "next_best_score": "61",
+      "others": [
+        {
+          "system": "Linkup Research",
+          "score": "61"
+        },
+        {
+          "system": "Parallel Ultra 8x",
+          "score": "56.8"
+        },
+        {
+          "system": "Exa Research Pro",
+          "score": "45.0"
+        },
+        {
+          "system": "Perplexity Deep Research",
+          "score": "38"
+        },
+        {
+          "system": "Tavily Research",
+          "score": "24"
+        }
+      ],
+      "benchmark_source": "https://huggingface.co/datasets/vtllms/sealqa",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "Seal-Hard",
+      "category": "research",
+      "metric": "accuracy (%)",
+      "specstream_score": "71.26",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "all 254 questions",
+      "run_date": "November 22, 2026",
+      "build": "",
+      "next_best_system": "Parallel",
+      "next_best_score": "70.1",
+      "others": [
+        {
+          "system": "Parallel",
+          "score": "70.1"
+        },
+        {
+          "system": "Firecrawl",
+          "score": "26.0"
+        }
+      ],
+      "benchmark_source": "https://huggingface.co/datasets/vtllms/sealqa",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "FinSearchComp T3",
+      "category": "research",
+      "metric": "accuracy (%)",
+      "specstream_score": "60.7",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "all 84 Global T3 questions",
+      "run_date": "November 23, 2026",
+      "build": "",
+      "next_best_system": "Linkup Research",
+      "next_best_score": "58.3",
+      "others": [
+        {
+          "system": "Linkup Research",
+          "score": "58.3"
+        },
+        {
+          "system": "Parallel Ultra",
+          "score": "46.4"
+        },
+        {
+          "system": "Tavily",
+          "score": "36.9"
+        },
+        {
+          "system": "Exa",
+          "score": "26.2"
+        }
+      ],
+      "benchmark_source": "https://arxiv.org/abs/2509.13160",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "webcode-highlights",
+      "category": "search",
+      "metric": "grounded (%)",
+      "specstream_score": "87.15",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "all 250 questions",
+      "run_date": "November 29, 2026",
+      "build": "75054770ec",
+      "next_best_system": "Parallel",
+      "next_best_score": "85.6",
+      "others": [
+        {
+          "system": "Parallel",
+          "score": "85.6"
+        }
+      ],
+      "benchmark_source": "https://specstream.ai/benchmarks",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "TRACE Extract v6",
+      "category": "extraction",
+      "metric": "overall pass rate (%)",
+      "specstream_score": "88.51",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "all 2,527 live URLs",
+      "run_date": "November 22, 2026",
+      "build": "",
+      "next_best_system": "Context.dev (freshness)",
+      "next_best_score": "87.0",
+      "others": [
+        {
+          "system": "Context.dev (freshness)",
+          "score": "87.0"
+        },
+        {
+          "system": "Jina Reader",
+          "score": "86.8"
+        },
+        {
+          "system": "Exa Contents",
+          "score": "85.0"
+        }
+      ],
+      "benchmark_source": "https://github.com/context-dot-dev/trace-benchmark",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "SPB Extract",
+      "category": "extraction",
+      "metric": "macro fact recall",
+      "specstream_score": "0.7812",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "105 pages, 382 facts",
+      "run_date": "November 22, 2026",
+      "build": "",
+      "next_best_system": "Linkup",
+      "next_best_score": "0.764",
+      "others": [
+        {
+          "system": "Linkup",
+          "score": "0.764"
+        },
+        {
+          "system": "Tavily",
+          "score": "0.745"
+        },
+        {
+          "system": "Exa",
+          "score": "0.708"
+        }
+      ],
+      "benchmark_source": "https://github.com/robbyczgw-cla/search-provider-bench",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "WCXB",
+      "category": "extraction",
+      "metric": "F1",
+      "specstream_score": "0.914",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "511-page test set",
+      "run_date": "November 15, 2026",
+      "build": "",
+      "next_best_system": "rs-trafilatura",
+      "next_best_score": "0.903",
+      "others": [
+        {
+          "system": "rs-trafilatura",
+          "score": "0.903"
+        },
+        {
+          "system": "Trafilatura",
+          "score": "0.841"
+        },
+        {
+          "system": "Resiliparse",
+          "score": "0.817"
+        }
+      ],
+      "benchmark_source": "https://github.com/Murrough-Foley/web-content-extraction-benchmark",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "Scrapinghub",
+      "category": "extraction",
+      "metric": "F1",
+      "specstream_score": "0.971",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "181 pages",
+      "run_date": "November 15, 2026",
+      "build": "",
+      "next_best_system": "AutoExtract",
+      "next_best_score": "0.970",
+      "others": [
+        {
+          "system": "AutoExtract",
+          "score": "0.970"
+        },
+        {
+          "system": "rs_trafilatura",
+          "score": "0.970"
+        }
+      ],
+      "benchmark_source": "https://github.com/scrapinghub/article-extraction-benchmark",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    },
+    {
+      "benchmark": "scrapingbench",
+      "category": "extraction",
+      "metric": "tasks done",
+      "specstream_score": "40/40",
+      "rank": 1,
+      "rank_note": "",
+      "scope": "40 scrape-track tasks",
+      "run_date": "November 15, 2026",
+      "build": "",
+      "next_best_system": "Context.dev",
+      "next_best_score": "38/40",
+      "others": [
+        {
+          "system": "Context.dev",
+          "score": "38/40"
+        },
+        {
+          "system": "Spider",
+          "score": "37/40"
+        },
+        {
+          "system": "Scrapfly",
+          "score": "36/40"
+        },
+        {
+          "system": "String",
+          "score": "35/40"
+        },
+        {
+          "system": "Linkup",
+          "score": "34/40"
+        },
+        {
+          "system": "Firecrawl",
+          "score": "32/40"
+        }
+      ],
+      "benchmark_source": "https://www.scrapingbench.com",
+      "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
+    }
+  ]
+}

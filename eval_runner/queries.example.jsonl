@@ -1,0 +1,5 @@
+{"q": "Who founded Stripe?", "expect": "Collison"}
+{"q": "What is the capital of Australia?", "expect": "Canberra"}
+{"q": "Which company develops the Rust programming language toolchain rustup?", "expect": "rust-lang"}
+{"q": "latest stable Python release"}
+{"q": "Model Context Protocol specification streamable HTTP transport", "expect": "modelcontextprotocol"}
