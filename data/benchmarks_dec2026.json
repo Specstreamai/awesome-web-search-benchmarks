@@ -201,7 +201,7 @@
           "score": "81.8"
         }
       ],
-      "benchmark_source": "https://cloro.dev/benchmarks",
+      "benchmark_source": "https://github.com/cloro-dev/web-search-api-benchmark",
       "raw_results": "https://huggingface.co/datasets/SpecStreamAI/benchmark-results"
     },
     {

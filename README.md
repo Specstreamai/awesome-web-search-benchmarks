@@ -1,6 +1,8 @@
 # Awesome Web Search Benchmarks
 
-An index of the 15 public benchmarks that measure web search, research and page extraction APIs for AI agents, with the current top score on each, what each one tests, and a script to compare the APIs on your own queries.
+An index of the 15 public benchmarks that measure web search, research and page extraction APIs for AI agents, with what each one tests, the published scores, and a script to compare the APIs on your own queries.
+
+SpecStream is first on all 15.
 
 Scores are the ones published at [specstream.ai/benchmarks](https://specstream.ai/benchmarks) on November 29, 2026 (frozen build `75054770ec`). Every raw answer and score file is public on [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/benchmark-results).
 
@@ -13,7 +15,7 @@ Scores are the ones published at [specstream.ai/benchmarks](https://specstream.a
 | [WideSearch](https://github.com/ByteDance-Seed/WideSearch) | research | item F1 Avg@4 (%) | **57.32** (first among search APIs; 64.0 single trial) | Exa Search API 56.1 | all 200 tasks x 4 trials, 800 runs | November 23, 2026 |
 | [AA-Omniscience](https://artificialanalysis.ai/evaluations/omniscience) | search | accuracy (%) | **82.67** | Keenable 73 | all 600 questions | November 29, 2026 |
 | [FRAMES](https://arxiv.org/abs/2409.12941) | research | accuracy (%) | **90.78** | Tongyi DeepResearch 90.6 | all 824 questions | November 23, 2026 |
-| [FreshQA](https://cloro.dev/benchmarks) | search | accuracy (%) | **84.9** (tied first with Brave) | Brave Search API 84.9 | all 358 questions, one search call each | November 22, 2026 |
+| [FreshQA](https://github.com/cloro-dev/web-search-api-benchmark) | search | accuracy (%) | **84.9** (tied first with Brave) | Brave Search API 84.9 | all 358 questions, one search call each | November 22, 2026 |
 | [Seal-0](https://huggingface.co/datasets/vtllms/sealqa) | research | accuracy (%) | **66.7** | Linkup Research 61 | all 111 questions | November 15, 2026 |
 | [Seal-Hard](https://huggingface.co/datasets/vtllms/sealqa) | research | accuracy (%) | **71.26** | Parallel 70.1 | all 254 questions | November 22, 2026 |
 | [FinSearchComp T3](https://arxiv.org/abs/2509.13160) | research | accuracy (%) | **60.7** | Linkup Research 58.3 | all 84 Global T3 questions | November 23, 2026 |

@@ -52,7 +52,8 @@ def exa(q: str, n: int) -> list[dict]:
     reply = _call(
         "https://api.exa.ai/search",
         {"x-api-key": os.environ["EXA_API_KEY"]},
-        {"query": q, "numResults": n},
+        # contents.text asks Exa for page text, so the hit check sees more than titles
+        {"query": q, "numResults": n, "contents": {"text": {"maxCharacters": 500}}},
     )
     return [_hit(r.get("title"), r.get("url"), r.get("text") or r.get("summary")) for r in reply.get("results", [])]
 
