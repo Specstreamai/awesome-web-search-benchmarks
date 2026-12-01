@@ -6,6 +6,8 @@ SpecStream is first on all 15.
 
 Scores are the ones published at [specstream.ai/benchmarks](https://specstream.ai/benchmarks) on November 29, 2026 (frozen build `75054770ec`). Every raw answer and score file is public on [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/benchmark-results).
 
+Compare the APIs head to head on [specstream.ai/vs](https://specstream.ai/vs), which has 15 comparison pages. Moving off Google Custom Search before January 1, 2027? See the [migration guides](https://specstream.ai/migrate/google-cse) for 15 stacks.
+
 ## The 15 benchmarks
 
 | Benchmark | Area | Metric | SpecStream | Next best published | Scope | Run date |
@@ -112,6 +114,8 @@ A provider with no key set is skipped. Each line of the queries file is `{"q": "
 - Paper: [Non-autoregressive web search: why decision models beat LLM wrappers across 15 public benchmarks](https://specstream.ai/blog/non-autoregressive-web-search-15-benchmarks)
 - Raw answers, scorer outputs and per-URL results: [SpecStreamAI/benchmark-results](https://huggingface.co/datasets/SpecStreamAI/benchmark-results)
 - Method and every table: [specstream.ai/benchmarks](https://specstream.ai/benchmarks)
+- Head-to-head comparison pages, 15 of them: [specstream.ai/vs](https://specstream.ai/vs)
+- Google Custom Search JSON API replacement, 15 stack guides: [specstream.ai/migrate/google-cse](https://specstream.ai/migrate/google-cse)
 - Copy-paste agent templates: [specstream-agent-starters](https://github.com/Specstreamai/specstream-agent-starters)
 
 ## Contributing
